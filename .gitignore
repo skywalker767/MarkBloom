@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.local
+.env.*.local
+
+# private user workspace
+private_workspace/
+workspace/
+content/
+articles/
+drafts/
+output/
+exports/
+uploads/
+assets/generated/
+
+# generated assets
+*.generated.png
+*.generated.jpg
+*.generated.jpeg
+*.generated.webp
+
+# logs and cache
+logs/
+*.log
+.cache/
+.tmp/
+temp/
+
+# dependencies and build
+node_modules/
+dist/
+build/
+.vite/

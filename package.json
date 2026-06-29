@@ -1,0 +1,41 @@
+{
+  "name": "markbloom",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "tsx server/index.ts",
+    "start": "concurrently \"tsx server/index.ts\" \"vite\"",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@uiw/react-codemirror": "^4.23.13",
+    "@codemirror/lang-markdown": "^6.3.2",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.1",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.468.0",
+    "prettier": "^3.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0",
+    "remark-parse": "^11.0.0",
+    "remark-stringify": "^11.0.0",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.15",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
